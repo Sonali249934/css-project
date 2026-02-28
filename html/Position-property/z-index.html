@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Property: z-index</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            position: relative;
+            background-color: burlywood;
+            height: 200px;
+            width: 200px;
+        }
+        .box {
+            position: absolute;
+            height: 100px;
+            width: 100px;
+            text-align: center;
+            font-size: 25px;
+        }
+        #box1 {
+            
+            background-color: red;
+            left: 20px;
+            top: 60px;
+            z-index: 2;
+        }
+        #box2 {
+            background-color: aqua;
+            left: 60px;
+            top: 20px;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="box1" class="box">z-index2</div>
+        <div id="box2" class="box">z-index1</div>
+    </div>
+</body>
+</html>

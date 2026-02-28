@@ -1,0 +1,38 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    text-align: center;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    margin: 5px;
+    padding: 5px;
+    border: 2px solid black;
+    
+}
+#container{
+    height: 600px;
+    width: 600px;
+    margin: 5px;
+    padding: 5px;
+    background-color: aquamarine;
+    border: 2px solid black;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+    align-content: end;
+    /* align-content: center;
+    align-content: start; */
+}
+#box1{background-color: cadetblue;}
+#box2{background-color: burlywood;}
+#box3{background-color: chartreuse;}
+#box4{background-color: cornflowerblue;}

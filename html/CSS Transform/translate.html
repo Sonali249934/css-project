@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-translate=1.0">
+    <title>translate property</title>
+    <style>
+        .box {
+            height: 60px;
+            width: 60px;
+            margin: 10px;
+            padding: 5px;
+            border: 2px solid black;
+            background-color: plum;
+            border-radius: 5px;
+            position: relative;
+            top: 50px;
+            left: 50px;
+
+            transition: all 1s ease-in;
+        }
+        #box1:hover{transform:translate(50px);}
+        #box2:hover{transform: translate(50px, 50px);}
+        #box3:hover{transform: translatex(-50px);}
+        #box4:hover{transform: translatey(50px);}
+        
+    </style>
+</head>
+<body>
+    <div id="box1"class="box">translate</div>
+    <div id="box2"class="box">translate</div>
+    <div id="box3"class="box">translate</div>
+    <div id="box4"class="box">translate</div>
+    
+</body>
+</html>

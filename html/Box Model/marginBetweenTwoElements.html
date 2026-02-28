@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margin property between two elements</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        .pad {
+            height: 50px;
+            width: 50px;
+            padding: 10px;
+        }
+
+        /* vertical gap between the two div will be the 50px because 50(top of second div)>35(bottom of first div) */
+        #first {
+            background-color: lightseagreen;
+            margin: 5px 10px 35px 20px;
+        }
+        #second {
+            background-color: lightcoral;
+            margin: 50px 10px 15px 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="first" class="pad">First</div>
+    <div id="second" class="pad">Second</div>
+</body>
+</html>

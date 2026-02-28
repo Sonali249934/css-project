@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text-decoration property</title>
+    <style>
+        #head1 {
+            background-color: limegreen;
+            text-decoration: underline;
+        }
+        #head2 {
+            background-color: orange;
+            text-decoration: overline;
+            
+        }
+        #head3 {
+            background-color: cyan;
+            text-decoration: line-through;
+        }
+        #head4 {
+            background-color: violet;
+            text-decoration: none;
+        }
+        
+        /* removes default underline due to <a> tag. */
+        #link {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="head1">This is my heading</h1>
+    <h1 id="head2">This is my heading</h1>
+    <h1 id="head3">This is my heading</h1>
+    <h1 id="head4">This is my heading</h1>
+
+    <a id="link" href="#">This is a link</a>
+</body>
+</html>

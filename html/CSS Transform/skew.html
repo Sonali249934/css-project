@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-skew=1.0">
+    <title>skew property</title>
+    <style>
+        .box {
+            height: 60px;
+            width: 60px;
+            margin: 10px;
+            padding: 5px;
+            border: 2px solid black;
+            background-color: plum;
+            border-radius: 5px;
+            position: relative;
+            top: 50px;
+            left: 50px;
+
+            transition: all 1s ease-in;
+        }
+        #box1:hover{transform:skew(45deg);}
+        #box2:hover{transform: skew(50deg);}
+        #box3:hover{transform: skewx(90deg);}
+        #box4:hover{transform: skewy(45deg);}
+        
+    </style>
+</head>
+<body>
+    <div id="box1"class="box">skew</div>
+    <div id="box2"class="box">skew</div>
+    <div id="box3"class="box">skew</div>
+    <div id="box4"class="box">skew</div>
+    
+</body>
+</html>

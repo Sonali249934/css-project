@@ -1,0 +1,26 @@
+<!--  not mostly used,because it is used for specific dimension, which is not most required -->
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media queries -> width property</title>
+    <style>
+        .box {
+            height: 100px;
+            width: 300px;
+            padding: 5px;
+            background-color: aquamarine;
+        }
+        @media screen and (width: 300px) {
+            .box {
+                background-color: blue;
+            }
+            /*  goto inspect and then change the size of screen */
+        }
+    </style>
+  </head>
+  <body>
+    <div class="box">Box</div>
+  </body>
+  </html>

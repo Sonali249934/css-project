@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Border Property</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        .box {
+            /* this is the box height and width */
+            height: 50px;
+            width: 50px;
+            padding: 2px;
+            margin: 5px;
+        
+        }
+        #first {
+            background-color: lightgreen;
+            border-radius: 10px; 
+            border: 5px solid green;
+        }
+        #second {
+            background-color: lightcoral;
+            border-radius: 5px 10px 15px 20px;
+            border: 5px dashed red;
+        }
+        #third {
+            background-color: lightblue;
+            border: 5px dotted blue;
+        }
+    </style>
+</head>
+<body>
+    <div id="first" class="box">First</div>
+    <div id="second" class="box">Second</div>
+    <div id="third" class="box">Third</div>
+</body>
+</html>

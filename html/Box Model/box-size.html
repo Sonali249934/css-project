@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contain box and Border box</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* goto inspect and check box-sizing in both div */
+        #first {
+            height: 100px;
+            width: 100px;
+            padding: 20px;
+            border: 5px solid blue;
+            margin: 10px;
+            background-color: lightseagreen;
+            box-sizing: content-box;
+        }
+        #second {
+            height: 100px;
+            width: 100px;
+            padding: 20px;
+            border: 5px solid;
+            margin: 10px;
+            background-color: lightcoral;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <div id="first">First</div>
+    <div id="second">Second</div>
+</body>
+</html>
